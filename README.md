@@ -12,6 +12,13 @@
 pnpm add express cors dotenv pg typescript
 ```
 
+**Type files of the packages**
+
+```bash
+pnpm add @types/express
+pnpm add -D @types/cors
+```
+
 ```bash
 pnpm exec tsc --init
 ```
@@ -56,4 +63,20 @@ Also, we can make this changes in the `tsconfig.ts`
 	"include": ["src/**/*"], // which files to check
 	"exclude": ["node_modules", "dist"]
 }
+```
+
+### To auto update the server
+
+```bash
+pnpm add -D tsx
+```
+
+Also add in the `package.json`:
+
+```json
+"scripts": {
+	"dev": "tsx watch src/server.ts",
+	"start": "tsx dist/app.ts",
+	"test": "echo \"Error: ... exit 1"
+},
 ```
