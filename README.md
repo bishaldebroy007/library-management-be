@@ -4,6 +4,7 @@
 
 - book
 - auth
+  -- id, name, email, pass, role
 - borrow_book_info
 
 ## Installing necessary packages and config
@@ -17,6 +18,7 @@ pnpm add express cors dotenv pg typescript
 ```bash
 pnpm add @types/express
 pnpm add -D @types/cors
+pnpm add -D @types/pg
 ```
 
 ```bash
